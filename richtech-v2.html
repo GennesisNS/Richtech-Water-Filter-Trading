@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Richtech Water Filter Trading</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <div class="wrap">
+            <a class="brand" href="#home"><img src="data:image/jpeg;base64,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"
+                    alt="">Richtech</a>
+            <div id="menu"><a href="#services">Services</a><a href="#about">About</a><a href="#clients">Clients</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQ</a><a class="btn" href="mailto:richtechwaterfiltration@gmail.com">Get in Touch</a>
+            </div>
+            <div class="tools"><button id="burger" aria-label="Menu">☰</button></div>
+        </div>
+    </nav>
+    <main>
+        <section id="home" class="hero">
+            <div class="wrap">
+                <p class="tag">Smart Filtration, Pure Hydration</p>
+                <h1>Richtech <em>Water Filter</em> Trading</h1>
+                <p class="lead">We don’t just sell filters, we offer water treatment solutions.</p>
+                <div class="actions"><a class="btn pri" href="mailto:richtechwaterfiltration@gmail.com">Get in Touch</a><a class="btn" href="#services">Learn more</a></div>
+            </div>
+        </section>
+        <section style="padding:20px 0 70px">
+            <div class="wrap">
+                <p class="tag" style="text-align:center">Trusted by clients like</p>
+                <ul class="proof">
+                    <li>Manila Hotel</li>
+                    <li>Jollibee</li>
+                    <li>Uniqlo</li>
+                    <li>Marco Polo Cebu</li>
+                    <li>Pizza Express</li>
+                    <li>Fat Seed Café</li>
+                </ul>
+            </div>
+        </section>
+        <section id="services" class="soft">
+            <div class="wrap">
+                <header class="head">
+                    <p class="tag">Services</p>
+                    <h2>Our Services</h2>
+                    <p>We design, fabricate, install and commission our systems based on specific needs of our clients.
+                    </p>
+                </header>
+                <div class="three">
+                    <article><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11Z" />
+                        </svg>
+                        <h3>Filtration Systems</h3>
+                        <ul>
+                            <li>UV Sterilizers</li>
+                            <li>Carbon Filters (any size)</li>
+                            <li>Multi-Media Filters (any size)</li>
+                            <li>Softeners (any size)</li>
+                        </ul>
+                    </article>
+                    <article><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 6h16M4 12h16M4 18h16" />
+                            <circle cx="9" cy="6" r="2" />
+                            <circle cx="15" cy="12" r="2" />
+                            <circle cx="9" cy="18" r="2" />
+                        </svg>
+                        <h3>Advanced Treatment</h3>
+                        <ul>
+                            <li>Reverse Osmosis Systems ( Fresh Water, Brackish Water - any size)</li>
+                            <li>Chlorination Systems</li>
+                            <li>De-Ionized Systems</li>
+                            <li>Anti Scalant</li>
+                        </ul>
+                    </article>
+                    <article><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M15 4a5 5 0 0 0-5 7l-7 7 3 3 7-7a5 5 0 0 0 7-6l-3 3-3-1-1-3Z" />
+                        </svg>
+                        <h3>Supply &amp; Services</h3>
+                        <ul>
+                            <li>Replacement Filters, Media, and Resins</li>
+                            <li>Design and Commissioning</li>
+                            <li>Maintenance</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <div class="wrap split">
+                <div class="about">
+                    <p class="tag">About us</p>
+                    <h2>A full service water treatment company</h2>
+                    <p>Richtech Water Filter Trading (formerly RRDS Water Filter Supply and Service) was founded in November 2024 to become the distributor of Water Filtration System products in the Philippines. Richtech Water Filter Trading is a full service
+                        water treatment company and is involved exclusively in the water treatment business. We design, fabricate, install and commission our systems based on specific needs of our clients. Unlike many other companies in this business,
+                        we don’t just sell filters, we offer water treatment solutions. We also offer supply, service and maintenance contracts to our customers to ensure that our systems are kept in optimal running condition. Richtech Water Filter Trading
+                        is active in the Commercial market. Our company can also handle water treatment projects of any size and complexity.</p>
+                    <p style="margin-top:14px">Richtech Water Filter Trading offers systems for all foodservice applications, including post mix (fountain), ice machines, coffee &amp; espresso machines, steamers and drinking water systems as well as food preparation sinks.</p>
+                </div>
+                <div>
+                    <p class="tag" style="margin-bottom:24px">How we work</p>
+                    <ol class="steps">
+                        <li><b>Design</b><span>Based on the specific needs of our clients.</span></li>
+                        <li><b>Fabricate</b><span>We build the system for the job.</span></li>
+                        <li><b>Install and commission</b><span>We set it up and put it into service.</span></li>
+                        <li><b>Maintain</b><span>Contracts to keep it in optimal running condition.</span></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        <section id="clients" class="soft">
+            <div class="wrap">
+                <header class="head">
+                    <p class="tag">Clients</p>
+                    <h2>Our Clients</h2>
+                    <p>Partial list of Richtech Water Filter Trading clients in the Philippines</p>
+                </header>
+                <input type="search" id="q" placeholder="Search by name or city" aria-label="Search clients">
+                <div class="box">
+                    <ul class="list" id="list">
+                        <li>8th Street Food Hall Inc. – Caloocan City</li>
+                        <li>Hineleban Coffee – Makati City</li>
+                        <li>Dough Knead Café – Tagaytay City</li>
+                        <li>Hazelberry Café – Quezon City</li>
+                        <li>Almearak Corporation DC Heroes Café – Mandaluyong City</li>
+                        <li>Taza Mia Corp. ( Chain Store )</li>
+                        <li>Westown Coffee ( Chain Store )</li>
+                        <li>Cava Café- The Podium Pasig City</li>
+                        <li>Uke Box Café – Quezon City</li>
+                        <li>Helping Hand Café – Makati City</li>
+                        <li>Blu Coffee Showroom – Pasig City</li>
+                        <li>Blu Coffee Showroom – Mandaluyong City</li>
+                        <li>Concept Specialist Showroom – Quezon City</li>
+                        <li>Equilibrium Coffee Warehouse – Tunasan Muntinlupa City</li>
+                        <li>BCA Asia Showroom – Tunasan Muntinlupa City</li>
+                        <li>BCA Asia Showroom – Iloilo City</li>
+                        <li>James &amp; Daughter Restaurant – Kapitolyo Pasig City</li>
+                        <li>Where’s Marcel Coffee ( Chain Store )</li>
+                        <li>Marco Polo Cebu ( Coffee Shop ) - Cebu</li>
+                        <li>Pizza Express ( Chain Store )</li>
+                        <li>Haruman Café – Makati City</li>
+                        <li>Bigasan Plus – San Juan City</li>
+                        <li>Twenty Four Café – Angeles City</li>
+                        <li>Café Tribu – Pasay Franchise</li>
+                        <li>Beyond Concepts Inc.</li>
+                        <li>Bean and Arts Café- Pasig City</li>
+                        <li>Café Beam – Baliwag Bulacan</li>
+                        <li>Quality Choices Corporation – Bocaue Bulacan</li>
+                        <li>Maxx Café – Parang Marikina</li>
+                        <li>Carlitos Seasig Seafood Paluto – Mandaluyong City</li>
+                        <li>Fat Seed Café –Makati One Ayala and Greenbelt 3</li>
+                        <li>Fat Seed Café- Bonifacio Global City and UP Town Center Quezon City</li>
+                        <li>Fat Seed Café – Molito Alabang</li>
+                        <li>Koibitos Gelato Commissary and Stores – Lipa City and Malvar Batangas</li>
+                        <li>Mandarin Sky Commissary – Caloocan City</li>
+                        <li>Mandarin Sky Stores – Volley Golf, SM Grand Central Caloocan City</li>
+                        <li>Coffee Theory Roasters – Quezon City</li>
+                        <li>Bake and Brew Café – Quezon City</li>
+                        <li>Café Singko – BF Homes Paranaque City</li>
+                        <li>Café Segundo – Malingap St. Quezon City</li>
+                        <li>Open Kitchen &amp; Café – Pasig City</li>
+                        <li>Black Scoop Café Stores ( Chain Store )</li>
+                        <li>First Brew Café – Quezon City</li>
+                        <li>Jill &amp; Pops Kitchen Café – Taytay Rizal</li>
+                        <li>Café Thalia – Quezon City</li>
+                        <li>Appercura Coffee House – Quezon City</li>
+                        <li>Katrina s Café – Bacolor Pampanga</li>
+                        <li>Rodolfo &amp; Lolita Café – Floridablanca Pampanga</li>
+                        <li>Aqua V Water Refilling Station – Quezon City</li>
+                        <li>Cian’s Aqua Refilling Station – Lian Batangas</li>
+                        <li>Francos Water Refilling Station – Balibago Lian Batangas</li>
+                        <li>Francia Water Refilling Station- Montalban Rizal</li>
+                        <li>Jubilee Water Station – Quezon City</li>
+                        <li>City Bites &amp; Teatime Inc. ( Chain Strore )</li>
+                        <li>Awitala Café – Guiginto Bulacan</li>
+                        <li>Café Sucre – Guiginto Bulacan</li>
+                        <li>Jungle Base Café – San Fernando Pampanga</li>
+                        <li>Black Fish Café – Angeles City Pampanga</li>
+                        <li>Le Questria Café - Philippe Tarsier Recreation Inc. – Amuyong Alfonso Cavite / Tagaytay</li>
+                        <li>JK Essentials – Bonifacio Global City</li>
+                        <li>Jims Café &amp; Restaurant - CGJ Food and Beverage House – Magsaysay Manila City</li>
+                        <li>Caden Handcrafted Donuts- Bonifacio Global City and Greenfield Mandaluyong City</li>
+                        <li>Ka Pepe Café – Mataas Na Kahoy Batangas Batangas</li>
+                        <li>RSM Restaurant – Nasugbu Batangas</li>
+                        <li>Uni-President Corporation ( Philippines ) Bonifacio Global City</li>
+                        <li>Yummy Chix Corp. Champion Hotpot – San Juan City</li>
+                        <li>JJJ Hostel and Resorts Inc. San Juan La Union City</li>
+                        <li>Sequoia Hotel Ombu Kusina– Quezon City</li>
+                        <li>Manila Hotel ( supply only )</li>
+                        <li>Manila Prince Hotel – Manila City</li>
+                        <li>Excelior Hotel - Las Pinas City</li>
+                        <li>Savano Hotel – San Jose Del Monte Bulacan</li>
+                        <li>Harolds Hotel – Quezon City</li>
+                        <li>Stella Boutique Hotel – Calapan Oriental Mindoro</li>
+                        <li>Olabella Food Corp. – Manila City</li>
+                        <li>Scout Honor – Pasig City</li>
+                        <li>Hanamaruken – Serendra BGC Taguig City</li>
+                        <li>Phoenix Dragon Restaurant – Paranaque City</li>
+                        <li>Lee Choa Chengco Corp – Frazzled Cook Quezon City</li>
+                        <li>Golden Stubs Restaurant Chain Inc. / JVRS Food Services</li>
+                        <li>Tobys Estate Rebel Alliance Food Supply Inc.</li>
+                        <li>Panamed Phils.</li>
+                        <li>AlJens Coffee Break – Morong Rizal and Pililla Rizal</li>
+                        <li>Phoenix Café – Tiaong Quezon Province</li>
+                        <li>Kuchi Food Hub – Bauan Batangas</li>
+                        <li>Kuchi Food Hub – Rosario Batangas</li>
+                        <li>Sibs Coffee Mobile Beverage Services – Mandaluyong City</li>
+                        <li>Café Ibarra – Valenzuela City</li>
+                        <li>Meet Café – San Manuel Tarlac</li>
+                        <li>Hillbarn Café – Tagaytay City</li>
+                        <li>The Ridge Café – Tagaytay City</li>
+                        <li>Coffea Arabica – Molino Cavite</li>
+                        <li>Road 8 Café – Quezon City</li>
+                        <li>Croissants De Pampanga Café – San Fernando Pampanga</li>
+                        <li>Golden Seafood Restaurant – Quezon City</li>
+                        <li>Private Residence – Quezon City</li>
+                        <li>Private Residence – Paranaque City</li>
+                        <li>The Bean Hill Café – San Jose Tarlac</li>
+                        <li>Embers Café – Bato Camarines Sur</li>
+                        <li>Flatwhite Café –SM Lipa City</li>
+                        <li>ISkin Aesthetic Lifestyle – Makati City</li>
+                        <li>Unlad Dorm House – Manila City</li>
+                        <li>Angcab Food Group – San Juan City</li>
+                        <li>Balai Adelina – Badoc Ilocos Norte</li>
+                        <li>Coffee Builders – Silang Cavite</li>
+                        <li>Laoag Beach House Resorts - Laoag City</li>
+                        <li>Diarist Thani - Dava0 City</li>
+                        <li>Mothers Wonderland – Tayabas Quezon</li>
+                        <li>The Beanery - Balanga, Orion, Dinalupihan, Olongapo Branch</li>
+                        <li>FBM Group of Companies – Cristina Villa, Casa Azul Resort, Boso-Boso Resort – Antipolo City
+                        </li>
+                        <li>Pamahaw by Dahon at Mesa – Silang Cavite</li>
+                        <li>BLCN Café – Pulilan Bulacan</li>
+                        <li>Private Residence – Malarayat Country Club Lipa City</li>
+                        <li>Private Residence – Malarayat Country Club Lipa City</li>
+                        <li>Private Residence – Malarayat Country Club Lipa City</li>
+                        <li>Private Residence – Malarayat Country Club Lipa City</li>
+                        <li>Private Residence – Malarayat Country Club Lipa City</li>
+                        <li>Private Residence – Malarayat Country Club Lipa City</li>
+                        <li>Private Residence – Lipa City</li>
+                        <li>Private Residence – Greenmeadows Pasig City</li>
+                        <li>Private Residence – Quezon City</li>
+                        <li>Private Residence – Quezon City</li>
+                        <li>Breakfast by Antonio – Oppus Mall Pasig City</li>
+                        <li>Breakfast by Antonio – Robinsons Magnolia Quezon City</li>
+                        <li>Breakfast by Antonio Commissary- Marikina City</li>
+                        <li>Breskfast by Antonio – Tagaytay City</li>
+                        <li>Resonate Café – Marikina City</li>
+                        <li>Milsa Tropical Farm – Zambonga City</li>
+                        <li>Impoted Options – Antipolo City</li>
+                        <li>Out Of the Box Café – UST Manila City</li>
+                        <li>Spikers Coffee House – Pasig City</li>
+                        <li>Uniqlo Glorietta 5 Makati City</li>
+                        <li>Uniqlo MOA Pasay City</li>
+                        <li>AM Espresso – Corner House San Juan City / Bagtikan Makati</li>
+                        <li>Simply Café – Porac Pampanga</li>
+                        <li>Lakbay Kain Restaurant – Las Pinas City</li>
+                        <li>Seven Plates – Corner House San Juan City</li>
+                        <li>Crepe Delicious – Katipunan Quezon City , SM Marikina City</li>
+                        <li>Jungle Brew – Paranaque City</li>
+                        <li>Kanto Café – Dagupan City</li>
+                        <li>But First Coffee – Olongapo City</li>
+                        <li>Full Print Manila Café – Aseana Paranaque City</li>
+                        <li>3 Monkey Café – Nuvali Sta Rosa Laguna</li>
+                        <li>5&amp;2 Café – Quaipo Manila City</li>
+                        <li>Maker &amp; Made – BGC Taguig City</li>
+                        <li>Top Creamery Mfg. Corporation – Las Pinas City</li>
+                        <li>Caravan Black Café- BGC Taguig City</li>
+                        <li>Atina Café – Quezon City</li>
+                        <li>PNGB – Dasmarinas Cavite</li>
+                        <li>Brutal by Chef Wadu</li>
+                        <li>18 Missouri San Juan City</li>
+                        <li>Mazu Asian Restaurant – Makati City</li>
+                        <li>Coppers Café – Alabang Muntinlupa City</li>
+                        <li>Private Residence – Mandaluyong City</li>
+                        <li>Majikasa Café- Magallanes Makati City</li>
+                        <li>Paceline Collection – Alabang Muntinlupa City</li>
+                        <li>Sabai by Uma Nota –Shangri-la Bonifacio Global City Taguig</li>
+                        <li>Smith &amp; Wollensky Americas Steakhouse – Bonifacio Global City Taguig</li>
+                        <li>Sea Blume Café – San Juan La Union</li>
+                        <li>Davao Temple - Davao City</li>
+                        <li>Lubi Resort - Davao City</li>
+                        <li>Club Paradise - Palawan</li>
+                        <li>Gentry Timepiece BGC – Bonifacio Global City Taguig</li>
+                        <li>Top Creamery Warehouse – Las Pinas</li>
+                        <li>Trillionaires Food Corp.- Jollibee Balayan Batangas</li>
+                        <li>Billionaires Food Corp. – Jollibee Calaca Batangas</li>
+                        <li>Lian Food Corp. – Jollibee Balibago Lian Batangas</li>
+                        <li>Idol Drip and Drive – Urdaneta Pangasinan</li>
+                        <li>Tara Kahit Saan – Cauayan Isabela</li>
+                        <li>Proscenium Rockwell Makati - Penthouse</li>
+                        <li>Calatagan Beach Resort - Calatagan Batangas</li>
+                        <li>La Union Beach House Resort - La Union</li>
+                        <li>Baguio Vacation House - Baguio City</li>
+                        <li>Glas Hotel - Ortigas Center Pasig</li>
+                        <li>St Lukes Reseach Center - Bonifacio Global City Taguig</li>
+                    </ul>
+                    <p id="none" hidden>No matching client.</p>
+                </div>
+                <h3 class="sub">Some Food Service Equipment Suppliers</h3>
+                <div class="box">
+                    <ul class="list">
+                        <li>Allied Metals, Inc.</li>
+                        <li>Besterm Intl Corp.</li>
+                        <li>Blizzardref Sales Corporation</li>
+                        <li>Top Creamery Food Mfg. Corp.</li>
+                        <li>Vista Grande Holdings Ltd</li>
+                        <li>Equilibrium Intertrade / Philippine Barista &amp; Coffee Academy</li>
+                        <li>Savoroso, Inc.</li>
+                        <li>Concept Specialist, Inc.</li>
+                        <li>SBCLI Consultancy</li>
+                        <li>Barista Depot</li>
+                        <li>Strata Development Corp.</li>
+                        <li>Hawaian Coffee Corp.</li>
+                        <li>Conlins Coffee / Boyd’s Coffee</li>
+                        <li>Allegro Beverage Corp.</li>
+                        <li>Blu Coffee Distributors</li>
+                        <li>The Culinary Exchange Inc.</li>
+                        <li>El Kapitan Trading Corp.</li>
+                        <li>Edsa Beverage Design</li>
+                        <li>MJD Kitchen Solutions</li>
+                        <li>GMI Trading Inc.</li>
+                        <li>QAD Builders and Construction Supply</li>
+                        <li>Prokrate International</li>
+                        <li>GMI Trading Corp.</li>
+                        <li>Kitchentech International</li>
+                    </ul>
+                </div>
+                <p class="after">And many more in the food-service chains, QSR’s as well as commercial, Industrial and domestic.
+                </p>
+            </div>
+        </section>
+        <section id="portfolio">
+            <div class="wrap">
+                <header class="head">
+                    <p class="tag">Portfolio</p>
+                    <h2>Our Work</h2>
+                    <p>Our business location and past projects</p>
+                </header>
+                <div class="filters"><button class="on" data-f="all">All</button><button data-f="location">Our
+                        Location</button><button data-f="project">Past Projects</button></div>
+                <div class="gallery">
+                    <figure data-c="location">
+                        <div class="ph">Office front<small>images/location-1.jpg</small></div><img src="images/location-1.jpg" alt="Office front" onerror="this.remove()">
+                        <figcaption>Office front</figcaption>
+                    </figure>
+                    <figure data-c="location">
+                        <div class="ph">Workshop<small>images/location-2.jpg</small></div><img src="images/location-2.jpg" alt="Workshop" onerror="this.remove()">
+                        <figcaption>Workshop</figcaption>
+                    </figure>
+                    <figure data-c="location">
+                        <div class="ph">Our team<small>images/location-3.jpg</small></div><img src="images/location-3.jpg" alt="Our team" onerror="this.remove()">
+                        <figcaption>Our team</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 1<small>images/project-1.jpg</small></div><img src="images/project-1.jpg" alt="Project 1" onerror="this.remove()">
+                        <figcaption>Project 1</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 2<small>images/project-2.jpg</small></div><img src="images/project-2.jpg" alt="Project 2" onerror="this.remove()">
+                        <figcaption>Project 2</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 3<small>images/project-3.jpg</small></div><img src="images/project-3.jpg" alt="Project 3" onerror="this.remove()">
+                        <figcaption>Project 3</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 4<small>images/project-4.jpg</small></div><img src="images/project-4.jpg" alt="Project 4" onerror="this.remove()">
+                        <figcaption>Project 4</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 5<small>images/project-5.jpg</small></div><img src="images/project-5.jpg" alt="Project 5" onerror="this.remove()">
+                        <figcaption>Project 5</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 6<small>images/project-6.jpg</small></div><img src="images/project-6.jpg" alt="Project 6" onerror="this.remove()">
+                        <figcaption>Project 6</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 7<small>images/project-7.jpg</small></div><img src="images/project-7.jpg" alt="Project 7" onerror="this.remove()">
+                        <figcaption>Project 7</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 8<small>images/project-8.jpg</small></div><img src="images/project-8.jpg" alt="Project 8" onerror="this.remove()">
+                        <figcaption>Project 8</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 9<small>images/project-9.jpg</small></div><img src="images/project-9.jpg" alt="Project 9" onerror="this.remove()">
+                        <figcaption>Project 9</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 10<small>images/project-10.jpg</small></div><img src="images/project-10.jpg" alt="Project 10" onerror="this.remove()">
+                        <figcaption>Project 10</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 11<small>images/project-11.jpg</small></div><img src="images/project-11.jpg" alt="Project 11" onerror="this.remove()">
+                        <figcaption>Project 11</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 12<small>images/project-12.jpg</small></div><img src="images/project-12.jpg" alt="Project 12" onerror="this.remove()">
+                        <figcaption>Project 12</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 13<small>images/project-13.jpg</small></div><img src="images/project-13.jpg" alt="Project 13" onerror="this.remove()">
+                        <figcaption>Project 13</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 14<small>images/project-14.jpg</small></div><img src="images/project-14.jpg" alt="Project 14" onerror="this.remove()">
+                        <figcaption>Project 14</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 15<small>images/project-15.jpg</small></div><img src="images/project-15.jpg" alt="Project 15" onerror="this.remove()">
+                        <figcaption>Project 15</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 16<small>images/project-16.jpg</small></div><img src="images/project-16.jpg" alt="Project 16" onerror="this.remove()">
+                        <figcaption>Project 16</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 17<small>images/project-17.jpg</small></div><img src="images/project-17.jpg" alt="Project 17" onerror="this.remove()">
+                        <figcaption>Project 17</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 18<small>images/project-18.jpg</small></div><img src="images/project-18.jpg" alt="Project 18" onerror="this.remove()">
+                        <figcaption>Project 18</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 19<small>images/project-19.jpg</small></div><img src="images/project-19.jpg" alt="Project 19" onerror="this.remove()">
+                        <figcaption>Project 19</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 20<small>images/project-20.jpg</small></div><img src="images/project-20.jpg" alt="Project 20" onerror="this.remove()">
+                        <figcaption>Project 20</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 21<small>images/project-21.jpg</small></div><img src="images/project-21.jpg" alt="Project 21" onerror="this.remove()">
+                        <figcaption>Project 21</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 22<small>images/project-22.jpg</small></div><img src="images/project-22.jpg" alt="Project 22" onerror="this.remove()">
+                        <figcaption>Project 22</figcaption>
+                    </figure>
+                    <figure data-c="project">
+                        <div class="ph">Project 23<small>images/project23.jpg</small></div><img src="images/project23.jpg" alt="Project 23" onerror="this.remove()">
+                        <figcaption>Project 23</figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+        <section id="faq" class="soft">
+            <div class="wrap">
+                <header class="head">
+                    <p class="tag">FAQs</p>
+                    <h2>Frequently Asked Questions</h2>
+                </header>
+                <div class="faq">
+                    <details>
+                        <summary>What does Richtech do?</summary>
+                        <p>Richtech Water Filter Trading is a full service water treatment company and is involved exclusively in the water treatment business.</p>
+                    </details>
+                    <details>
+                        <summary>Do you only sell filters?</summary>
+                        <p>Unlike many other companies in this business, we don’t just sell filters, we offer water treatment solutions.</p>
+                    </details>
+                    <details>
+                        <summary>Do you offer maintenance?</summary>
+                        <p>We also offer supply, service and maintenance contracts to our customers to ensure that our systems are kept in optimal running condition.</p>
+                    </details>
+                    <details>
+                        <summary>How big a project can you handle?</summary>
+                        <p>Our company can also handle water treatment projects of any size and complexity.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            <div class="cols">
+                <div>
+                    <h4>Richtech Water Filter Trading</h4>
+                    <p>Smart Filtration, Pure Hydration</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+639568400995">0956- 8400995</a></li>
+                        <li><a href="mailto:richtechwaterfiltration@gmail.com">richtechwaterfiltration@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Address</h4>
+                    <p>Brgy Luyahan Lian Batangas, Philippines</p>
+                </div>
+            </div>
+            <p class="copy">&copy; 2026 Richtech Water Filter Trading</p>
+        </div>
+    </footer>
+    <div id="fab">
+        <div id="fabList"><a href="https://www.facebook.com/YOUR-PAGE-NAME" target="_blank" rel="noopener"><span>Facebook</span><i style="background:#1877f2"><svg class="" viewBox="0 0 24 24"
+                        aria-hidden="true">
+                        <path d="M15 3h-2a4 4 0 0 0-4 4v3H6v4h3v7h4v-7h3l1-4h-4V7.5a1 1 0 0 1 1-1h2Z" />
+                    </svg></i></a><a href="mailto:richtechwaterfiltration@gmail.com"><span>Email</span><i
+                    style="background:#d9463b"><svg class="" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="m3 7 9 7 9-7" />
+                    </svg></i></a><a href="tel:+639568400995"><span>Call</span><i style="background:#16a34a"><svg
+                        class="" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+                    </svg></i></a></div><button id="fabBtn" aria-label="Contact us" aria-expanded="false" aria-controls="fabList"><svg class="chat" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12Z" />
+            </svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18" />
+            </svg></button>
+    </div>
+    <script>
+        var $ = function(s) {
+                return document.querySelector(s)
+            },
+            all = function(s) {
+                return document.querySelectorAll(s)
+            };
+        $('#burger').onclick = function() {
+            $('#menu').classList.toggle('open')
+        };
+        all('#menu a').forEach(function(a) {
+            a.onclick = function() {
+                $('#menu').classList.remove('open')
+            }
+        });
+
+        function norm(s) {
+            return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        }
+        $('#q').oninput = function() {
+            var v = norm(this.value),
+                n = 0;
+            all('#list li').forEach(function(r) {
+                r.hidden = norm(r.textContent).indexOf(v) < 0;
+                if (!r.hidden) n++
+            });
+            $('#none').hidden = n > 0
+        };
+        all('.filters button').forEach(function(b) {
+            b.onclick = function() {
+                all('.filters button').forEach(function(x) {
+                    x.classList.toggle('on', x == b)
+                });
+                all('.gallery figure').forEach(function(g) {
+                    g.hidden = b.dataset.f != 'all' && g.dataset.c != b.dataset.f
+                })
+            }
+        });
+        var fab = $('#fab'),
+            fb = $('#fabBtn');
+
+        function setFab(o) {
+            fab.classList.toggle('open', o);
+            fb.setAttribute('aria-expanded', o)
+        }
+        fb.onclick = function() {
+            setFab(!fab.classList.contains('open'))
+        };
+        document.addEventListener('click', function(e) {
+            if (!fab.contains(e.target)) setFab(false)
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') setFab(false)
+        });
+        all('#fab a').forEach(function(a) {
+            a.addEventListener('click', function() {
+                setFab(false)
+            })
+        });
+    </script>
+</body>
+
+</html>
